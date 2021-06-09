@@ -4,7 +4,7 @@ Welcome to the Pokemon Automation wiki! To get started, choose a program(s) from
 ***
 
 **Basic Hardware** - Microcontroller only
-* [TurboA](https://github.com/Ensamma/SwSh-Arduino/wiki/TurboA)
+* TurboA
 * TrabeBot
 * [Watt Farmer](https://cdn.discordapp.com/attachments/755635697737531544/755640509376233522/WattFarmer.mov)
 
