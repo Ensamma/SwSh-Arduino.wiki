@@ -6,11 +6,11 @@ Welcome to the Pokemon Automation wiki! To get started, choose a program(s) from
 **Basic Hardware** - Microcontroller only
 * TurboA
 * TrabeBot
-* [Watt Farmer](https://cdn.discordapp.com/attachments/755635697737531544/772244388109090817/ShinyTerrakion.mp4)
+* [Watt Farmer](https://cdn.discordapp.com/attachments/755635697737531544/755640509376233522/WattFarmer.mov)
 
 ***
 
 **Advanced Hardware** - Microcontroller, UART cable, & HDMI cable
-* automatic purple beam finding
+* [Purple Beam Finder](https://cdn.discordapp.com/attachments/755635697737531544/817957563287076864/PurpleBeamFinder.mp4)
 * automaxlair
 * autonomous shiny hunting
