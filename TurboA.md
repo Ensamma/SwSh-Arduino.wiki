@@ -18,3 +18,10 @@ Once the program starts, it will enter the game and start mashing A at approxima
 This program uses TOLERATE_SYSTEM_UPDATE_MENU_FAST to bypass the system update window.
 
 This program has no program-specific configuration options.
+
+***
+
+
+**Discord Server:** 
+
+[<img src="https://canary.discordapp.com/api/guilds/695809740428673034/widget.png?style=banner2">](https://discord.gg/cQ4gWxN)
