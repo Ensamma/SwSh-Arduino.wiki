@@ -19,6 +19,7 @@ TurboA does exactly what its name implies - it endlessly presses A. The purpose 
 * For the Cram-o-matic, make sure you have already selected your ingredients. You need to keep an eye to make sure you stop the program when you run out of ingredients. Otherwise, it will keep churning through different items depending on what you have next in your inventory.
 
 Useful Tips:
+
 It takes about 16 hours and 3 million watts to dig the common fossils from 0 -> 960+.
 
 Rare fossils are 1/5’th the rarity of the common fossils.
