@@ -29,10 +29,10 @@ There are many different devices that can be used for this purpose.
 The most common is the [Arduino](https://store.arduino.cc/usa/arduino-uno-rev3) (the namesake of this project). Others that we support include the [Teensy](https://www.pjrc.com/teensy/) and the [Pro Micro](https://deskthority.net/wiki/Arduino_Pro_Micro).
 (Though we no longer recommend the Arduino.)
 
-The device by itself is sufficient for simple programs. More advanced programs will require communication with a computer.
+The device by itself is sufficient for basic programs. More advanced programs will require communication with a computer.
 This is done using a [serial connection](https://en.wikipedia.org/wiki/Serial_port).
 
-The device with a serial connection to a computer will allow a computer to control your Switch.
+Using the device with a serial connection to a computer will allow a computer to control your Switch.
 But any programs running with this setup are still "blind" in that they cannot see the Switch screen or hear any sounds.
 Thus this leads to the final component, "feedback". Feedback is where the program can utilize video and/or sound information from the Switch.
 This is done using a capture device such as a capture card that is used by streamers.
