@@ -47,7 +47,7 @@ To get started, consider a program(s) from the list you would like to use. List 
 | TradeBot |   |
 | TurboA |   |
 
-For Basic Hardware start here: link
+For Basic Hardware start here: [here](https://github.com/Ensamma/SwSh-Arduino/wiki/Basic-Hardware)
 
 For Advanced Hardware start here: [here](https://github.com/Ensamma/SwSh-Arduino/wiki/Advance-Programs)
 
