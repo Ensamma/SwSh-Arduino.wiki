@@ -8,14 +8,44 @@ To get started, consider a program(s) from the list you would like to use. List 
 
 | **Basic Hardware** | **Advanced Hardware** |
 | --- | --- |
-| Program | Program |
-| Program | Program |
-| Program | Program |
-| Program | Program |
-| Program | Program |
-| Program | Program |
-| Program | Program |
-| Program | Program |
+| AutoHost- MultiGame | Dex Rec Finders |
+| AutoHost - Rolling | FriendCode Adder |
+| Ball Thower | FriendSearchDisconect |
+| Beam Reset | Pkmn Home Page Swap |
+| Clothing Buyer | Prevent Sleep |
+| Custom Program | Purple Beam Finder |
+| DateSpam - BerryFarmer | Raid Item Farmer OHKO |
+| DateSpam - DailyHighlight | Autonomous Berry Tree |
+| DateSpam - LotoFarmer | Autonomous Fishing |
+| DateSpam - StowOnSideFarmer | Autonomous IOA Trade |
+| DateSpam - WattFarmer | Autonomous Overworld |
+| DaySkipper EU | Autonomous Regi |
+| DaySkipper JPN-7.8k | Autonomous Regigigas2 |
+| DaySkipper JPN | Autonomous Strong Spawn |
+| DaySkipper US| Autonomous SwordofJustice |
+| Den Roller | Autonomous Whistling  |
+| EggCombined2 | Stats Reset |
+| EggFetcher2 | Switch Viewer |
+| EggHatcher | Virtual Console |
+| EggSuperCombined2 |   |
+| Event Beam Finder |   |
+| Fast Code Entry |   |
+| Friend Delete |   |
+| GodEggDuplication |   |
+| GodEggItemDupe |   |
+| MassRelease |   |
+| MultiGameFossile |   |
+| PABotBase |   |
+| Hunt Regi |   |
+| Unattended IOA Trade |   |
+| Unattended Regi |   |
+| Unattended Regigias |   |
+| Unattended Regigigas2 |   |
+| Unattended StrongSpawn |   |
+| Unattended SwordOfJustice |   |
+| SurpriseTrade |   |
+| TradeBot |   |
+| TurboA |   |
 
 For Basic Hardware start here: link
 
