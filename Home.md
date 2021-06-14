@@ -5,7 +5,8 @@ New to Pokémon automation? This is what this guide is for!
 This wiki will walk you through the entire process of automating your game. This includes everything from what hardware to purchase, to setting it all up, to running them on your Switch.
 
 To get started, consider a program(s) from the list you would like to use. List is organized from least to most hardware required. Linked items below are to demo videos. 
-### Automation Level
+
+**Choose Your Automation Level**
 | **Basic Hardware** | **Advanced Hardware** |
 | --- | --- |
 | AutoHost- MultiGame | Dex Rec Finders |
