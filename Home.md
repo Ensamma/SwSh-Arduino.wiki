@@ -8,10 +8,14 @@ To get started, consider a program(s) from the list you would like to use. List 
 
 | **Basic Hardware** | **Advanced Hardware** |
 | --- | --- |
-| TurboA | [Purple Beam Finder](https://cdn.discordapp.com/attachments/755635697737531544/817957563287076864/PurpleBeamFinder.mp4) |
-| TradeBot | AutoMax Lair |
-| [Watt Farmer](https://cdn.discordapp.com/attachments/755635697737531544/755640509376233522/WattFarmer.mov) | Autonomous Shiny Hunting |
-|   | Program |
+| Program | Program |
+| Program | Program |
+| Program | Program |
+| Program | Program |
+| Program | Program |
+| Program | Program |
+| Program | Program |
+| Program | Program |
 
 For Basic Hardware start here: link
 
