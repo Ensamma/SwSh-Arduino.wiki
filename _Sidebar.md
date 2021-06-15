@@ -1,0 +1,26 @@
+[Home](https://github.com/Ensamma/SwSh-Arduino/wiki)
+
+- [Link1](link)
+   - [Link2](link)
+- Hardware
+   - Basic Hardware
+   - Advanced Hardware
+- Setup Tutorials
+   - Windows
+      - Teensy2.00
+      - Arduino UnoR3
+      - ProMicro
+   - Mac
+      - Teensy2.00
+      - Arduino / ProMicro
+- Program List
+   - Basic Programs
+   - Advanced Programs
+- Appendix
+   - [Change Grip Order Menu](https://github.com/Ensamma/SwSh-Arduino/wiki/Appendix_ChangeGripOrderMenu)
+   - [Day Skippers](https://github.com/Ensamma/SwSh-Arduino/wiki/Appendix_DaySkippers)
+   - [Global Settings](https://github.com/Ensamma/SwSh-Arduino/wiki/Appendix_GlobalSettings)
+   - [Maximizing Switch Stability](https://github.com/Ensamma/SwSh-Arduino/wiki/Appendix_MaximizingSwitchStability)
+   - [Raid Code](https://github.com/Ensamma/SwSh-Arduino/wiki/Appendix_RaidCode)
+   - [Unattended Shiny Hunting](https://github.com/Ensamma/SwSh-Arduino/wiki/Appendix_UnattendedShinyHunting)
+   - [User Slot Number](https://github.com/Ensamma/SwSh-Arduino/wiki/Appendix_UserSlotNumber)
